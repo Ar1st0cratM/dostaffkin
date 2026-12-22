@@ -9,7 +9,7 @@
                         autocomplete="off" />
                 </div>
                 <button id="trackButton" class="button track-button" type="button"
-                    (click)="trackShipment">Отследить</button>
+                    (click)="trackShipment()">Отследить</button>
             </div>
         </section>
         <section class="track-card track-result" id="trackResult" [class.is-visible]="trackResult()">
@@ -27,7 +27,7 @@
                             </svg>
                         </div>
                         <div class="track-route-address" id="trackFromValue">
-                            Откуда: {{treckResult()?.route.from}}
+                            Откуда: {{trackResult()?.route.from}}
                         </div>
                     </div>
                     <div class="track-route track-route-arrow">
@@ -48,7 +48,7 @@
                             </svg>
                         </div>
                         <div class="track-route-address" id="trackToValue">
-                            Куда: {{treckResult()?.route.to}}
+                            Куда: {{trackResult()?.route.to}}
                         </div>
                     </div>
                 </div>
